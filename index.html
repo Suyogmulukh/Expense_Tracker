@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="shortcut icon" href="./assets/poor.png" type="image/x-icon">
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>
+          <img
+            src="./assets/Gemini_Generated_Image_xhi94axhi94axhi9-removebg-preview.png"
+            alt="AI Logo"
+          />
+          Expense Tracker
+        </h1>
+        <button class="theme-toggle" id="themeToggle"></button>
+      </header>
+
+      <div class="transactions-section">
+        <h2>Transaction History</h2>
+        <ul class="transaction-list" id="transactionList"></ul>
+      </div>
+
+      <div class="summary">
+        <div class="balance-section">
+          <div class="balance-label">Your Balance</div>
+          <div class="balance-amount" id="balance">₹0.00</div>
+        </div>
+        <div class="summary-box">
+          <h3>Income</h3>
+          <div class="summary-amount income" id="income">₹0.00</div>
+        </div>
+        <div class="summary-box">
+          <h3>Expense</h3>
+          <div class="summary-amount expense" id="expense">₹0.00</div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h2>Add New Transaction</h2>
+        <form id="transactionForm">
+          <div class="form-group">
+            <label for="text">Description</label>
+            <input
+              type="text"
+              id="text"
+              placeholder="Enter description..."
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="amount">Amount</label>
+            <input
+              type="number"
+              id="amount"
+              placeholder="Enter amount..."
+              step="0.01"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="type">Type</label>
+            <select id="type" required>
+              <option value="income">Income</option>
+              <option value="expense">Expense</option>
+            </select>
+          </div>
+          <button type="submit">Add Transaction</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="./script/script.js"></script>
+  </body>
+</html>
